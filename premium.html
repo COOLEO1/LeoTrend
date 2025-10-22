@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeoTrend Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay">
+    <h1>LeoTrend Premium</h1>
+    <p>BY LEON Inc Malawi</p>
+    <div id="premium-content">
+      <p>Your mastery dashboard is unlocked.</p>
+      <p>Compare specs, hear voice feedback, and explore global picks.</p>
+    </div>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get("paid") === "true") {
+      document.getElementById("premium-content").style.display = "block";
+      const audio = new Audio("voice.mp3");
+      audio.play();
+    }
+  </script>
+</body>
+</html>
